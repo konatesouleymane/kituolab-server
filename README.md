@@ -37,11 +37,13 @@ It provides an environment for hosting backend applications, managing databases,
 
 ### Crop Yield Prediction API
 
-A machine learning prediction API developed with FastAPI and deployed using Docker.
+A machine learning prediction API developed with FastAPI and deployed on Kituolab Server.
 
 ### PyShort
 
-A URL shortening application running in a Docker container.
+A URL shortening application hosted on Kituolab Server.
+
+Each application is maintained in its own repository, where its source code and technical documentation are managed.
 
 ## Infrastructure Features
 
@@ -53,6 +55,7 @@ A URL shortening application running in a Docker container.
 - External application access through Cloudflare Tunnel.
 - Firewall configuration and network access control.
 - Reverse proxy configuration with Nginx.
+- Automated backup synchronization to a remote computer.
 
 ## Repository Structure
 
@@ -62,16 +65,32 @@ kituolab-server/
 │   ├── hardware.md
 │   ├── networking.md
 │   ├── security.md
-│   ├── backups.md
 │   ├── docker.md
-│   └── database.md
-├── services/
-│   ├── crop-yield-api.md
-│   └── pyshort.md
-├── diagrams/
+│   ├── database.md
+│   ├── backups.md
+│   ├── reverse-proxy.md
+│   └── maintenance.md
 ├── scripts/
+│   └── README.md
+├── services/
+│   ├── README.md
+│   ├── pyshort.md
+│   └── crop-yield-api.md
 └── README.md
 ```
+
+## Documentation
+
+The `docs/` directory contains technical documentation covering:
+
+- Server hardware and specifications.
+- Network configuration and remote access.
+- Security and firewall configuration.
+- Docker infrastructure.
+- PostgreSQL database management.
+- Database backup and synchronization.
+- Nginx reverse proxy and external access.
+- Server maintenance and monitoring.
 
 ## Security
 
